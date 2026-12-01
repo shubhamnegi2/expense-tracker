@@ -41,7 +41,7 @@ jobs:
 
       # Built on GitHub's runner (not EAS cloud), so it doesn't use EAS build quota.
       - name: Build Android dev-client (local)
-        run: eas build --local --platform android --profile development --non-interactive --output ./kharcha-dev.apk
+        run: eas build --local --platform android --profile development --non-interactive --output ./expense-tracker-dev.apk
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           ORG_GRADLE_PROJECT_reactNativeArchitectures: arm64-v8a
@@ -50,4 +50,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: dev-client-apk
-          path: kharcha-dev.apk
+          path: expense-tracker-dev.apk

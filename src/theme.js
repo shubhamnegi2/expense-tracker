@@ -1,0 +1,45 @@
+export const light = {
+  mode: 'light',
+  bg: '#F4F5FA',
+  card: '#FFFFFF',
+  text: '#151722',
+  sub: '#6E7385',
+  faint: '#A3A7B7',
+  border: '#E6E8F0',
+  input: '#EEF0F6',
+  primary: '#6C5CE7',
+  primarySoft: '#ECE9FF',
+  onPrimary: '#FFFFFF',
+  danger: '#E5484D',
+  dangerSoft: '#FDECEC',
+  success: '#22A06B',
+  successSoft: '#E3F6EE',
+  warn: '#E8A317',
+  backdrop: 'rgba(10,12,20,0.45)',
+};
+
+export const dark = {
+  mode: 'dark',
+  bg: '#0D0E13',
+  card: '#181A22',
+  text: '#F1F2F7',
+  sub: '#9A9FB2',
+  faint: '#5F6475',
+  border: '#262935',
+  input: '#20232D',
+  primary: '#8B7DFF',
+  primarySoft: '#262249',
+  onPrimary: '#FFFFFF',
+  danger: '#FF6369',
+  dangerSoft: '#3A1D21',
+  success: '#3DD68C',
+  successSoft: '#163327',
+  warn: '#FFB224',
+  backdrop: 'rgba(0,0,0,0.6)',
+};
+
+export const CAT_COLORS = [
+  '#6C5CE7', '#00B894', '#E17055', '#0984E3', '#FDCB6E', '#E84393',
+  '#00CEC9', '#D63031', '#A29BFE', '#55EFC4', '#FAB1A0', '#74B9FF',
+  '#F368E0', '#FF9F43', '#10AC84', '#5F27CD',
+];
